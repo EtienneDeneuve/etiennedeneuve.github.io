@@ -84,7 +84,7 @@
     "@cspell/dict-terraform": "^1.1.4",
     "@frontmatter/extensibility": "^0.0.18",
     "@lhci/cli": "^0.16.0",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@resvg/resvg-js": "^2.6.2",
     "@types/uuid": "^11.0.0",
     "@typescript-eslint/parser": "^8.65.0",
